@@ -4,5 +4,7 @@ After, we need to add privileged users. You type "useradd name" and then "passwd
 
 3 Linux Commands:
 dd: this command copies and converts files into the appropriate format
+
 netstat: this command shows your network statistics, as well as information on how your system/computer is communicating with other devices
+
 rmdir: this command is quite simple, it just removes the chosen or selected directories. 
