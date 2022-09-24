@@ -1,0 +1,5 @@
+1. In Wireshark, there are a few different things related to DHCP. One is the DHCP offer. A DHCP offer is a packet that is initially sent/delivered to everyone on the same subnet network. When a device or system receives the message, it is able to recognize that there is a DHCP server available on that network. It shows the client IP address, the next server's IP, and the relay's agent IP.
+
+2. In Wireshark, there is also the DHCP ACK packet. This is a packet/message that is sent last to the IP address. This packet contains info about the IP lease time as well as its parameters. For example, the packet in Wireshark has a lease time of 1 hour. 
+
+3. Finally, DHCP request. Quite simple. This packet/message requests the network's data, which includes network configuration and the IP address. Then, the request lets all the DHCP servers on the same subnet know about the selection by broadcasting its request message. Meaning, it sends out the broadcast, so that the servers not selected are able to receive the message, and get rid of any data necessary. 
