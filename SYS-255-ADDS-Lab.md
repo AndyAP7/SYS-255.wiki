@@ -1,0 +1,1 @@
+My plan for the assessment is to do the VMs in order. Phase 1, will be the pfsense, Phase 2, the workstation, Phase 3, AD01, and Phase 4, DHCP. Since everything will be wiped, I'll do everything in order of how I did them before. 
