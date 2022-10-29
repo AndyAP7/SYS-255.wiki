@@ -1,0 +1,2 @@
+To join my domain, I first needed to install realmd. The command to do this was, "sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd." I did this command while in root, using the sudo -i command. Once, that is installed, I needed to join my realm. So I typed "realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local." Then, it will prompt me for my password, and after I enter the password, it has joined my domain. I can check this by using the "realm list" command. And I will see that the domain name is, andy.local. 
+
